@@ -1,0 +1,6 @@
+﻿.env
+google-creds.json
+venv/
+__pycache__/
+*.ogg
+*.pyc
